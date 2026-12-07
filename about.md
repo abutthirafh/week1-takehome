@@ -26,3 +26,5 @@ The farm owner or manager is mainly responsible for recording and checking farm 
  Project Interest
 
 This visit increased my interest in developing a Poultry Farm Management System. I believe a digital solution that provides real-time farm records, automated reports, vaccination reminders, and production monitoring could reduce manual work, improve accuracy, and help poultry farmers make better decisions.
+
+Poultry farmers repeatedly record daily feeding activities, including the quantity of feed given to the birds and the cost of feeding.
