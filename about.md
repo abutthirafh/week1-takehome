@@ -28,3 +28,5 @@ The farm owner or manager is mainly responsible for recording and checking farm 
 This visit increased my interest in developing a Poultry Farm Management System. I believe a digital solution that provides real-time farm records, automated reports, vaccination reminders, and production monitoring could reduce manual work, improve accuracy, and help poultry farmers make better decisions.
 
 Poultry farmers repeatedly record daily feeding activities, including the quantity of feed given to the birds and the cost of feeding.
+
+Daily Feed Cost Calculation – To calculate the total amount spent on poultry feed each day by multiplying the quantity of feed used by its price per unit.console.log("Happy New Year");1 & 2. calculators.js
