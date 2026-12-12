@@ -30,3 +30,15 @@ This visit increased my interest in developing a Poultry Farm Management System.
 Poultry farmers repeatedly record daily feeding activities, including the quantity of feed given to the birds and the cost of feeding.
 
 Daily Feed Cost Calculation – To calculate the total amount spent on poultry feed each day by multiplying the quantity of feed used by its price per unit.console.log("Happy New Year");1 & 2. calculators.js
+
+# My Final Two Capstone Project Choices
+
+**First Choice: PoultryBook – Poultry Farm Management System**
+
+I choose PoultryBook because I have access to a real poultry farm where I can observe daily operations, identify challenges and gather actual business requirements. I want to build a system that helps poultry farmers manage flock records, feeding, vaccination, mortality, egg production, inventory, expenses and sales. My goal is to develop a technically impressive and practical solution that can improve poultry farm management.
+
+**Second Choice: TailorBook – Tailoring Business Management System**
+
+My second choice is TailorBook. This project will help tailoring businesses manage customer records, measurements, clothing orders, payments and delivery schedules.
+
+**My preference:** PoultryBook is my first choice, while TailorBook is my alternative.
