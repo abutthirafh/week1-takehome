@@ -42,3 +42,14 @@ I choose PoultryBook because I have access to a real poultry farm where I can ob
 My second choice is TailorBook. This project will help tailoring businesses manage customer records, measurements, clothing orders, payments and delivery schedules.
 
 **My preference:** PoultryBook is my first choice, while TailorBook is my alternative.
+
+The Poultry Farm Management System must remember the following information between restarts:
+1. Bird Records: Total number of birds, bird types, ages, and health conditions.
+2. Feed Records: Daily feed consumption, quantities, and feeding expenses.
+3. Vaccination and Medication Records: Vaccination dates, medication details, and treatment history.
+4. Mortality Records: Number of birds that die and the dates recorded.
+5. Egg Production Records: Daily number of eggs collected.
+6. Sales Records: Birds and eggs sold, quantities, prices, and total income.
+7. Expense Records: Money spent on feed, medication, labour, and other farm activities.
+8. Farm Inventory: Available feed, medicines, equipment, and other supplies.
+9. User Accounts: Login details and access permissions for authorised users.
